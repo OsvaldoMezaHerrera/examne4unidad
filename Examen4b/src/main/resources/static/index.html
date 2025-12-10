@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reportes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="titulo">Reportes</h1>
+
+<section class="reportes">
+<h2 class="sudtitulo">Crear Reporte</h2>
+<input type="text" id="productName" name="productName" placeholder="Producto" class="dato">
+<input type="text" id="problemDescription" name="problemDescription" placeholder="Problema" class="dato">
+<input type="date" id="reportDate" name="reportDate" placeholder="Fecha" class="dato">
+<button class="btn-crear" onclick="createReport()">Crear</button>
+</section>
+<div id="msg" ></div>
+
+<section class="reportes">
+<h2 class="sudtitulo">Buscar por id</h2>
+<input type="text" id="id" name="id" placeholder="id" class="dato">
+<button class="btn-buscar" onclick="searchById()">Buscar</button>
+<div id="busqueda" ></div>
+</section>
+
+<h2 class="sudtitulo">Lista de Reportes</h2>
+<button class="btn-lista"onclick="listReports()">Cargar reportes</button>
+<div id="cargar-lista" ></div>
+</body>
+<script src="app.js"></script>
+</html>
